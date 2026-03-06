@@ -1,0 +1,6 @@
+# Virtual Environment 
+yolo_env/ 
+__pycache__/ 
+*.pyc 
+*.avi 
+*.mp4 
